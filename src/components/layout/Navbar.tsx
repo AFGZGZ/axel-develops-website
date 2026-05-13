@@ -35,8 +35,15 @@ function Navbar() {
             >
               Contact
             </a>
+            <a
+              href="https://blog.axeldevelops.com/"
+              className="hover:opacity-50 transition uppercase"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Blog
+            </a>
           </div>
-
           {/* MOBILE */}
           <button
             onClick={() => setOpen(true)}

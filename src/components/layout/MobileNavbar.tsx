@@ -11,6 +11,11 @@ function MobileNavbar({ open, setOpen }: MobileNavbarProps) {
     { name: "Services", href: "#services" },
     { name: "Projects", href: "#projects" },
     { name: "Contact", href: "#contact" },
+    {
+      name: "Blog",
+      href: "https://blog.axeldevelops.com/",
+      external: true,
+    },
   ];
 
   return (
@@ -21,9 +26,8 @@ function MobileNavbar({ open, setOpen }: MobileNavbarProps) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.4 }}
-          className=" fixed inset-0 z-[100] backdrop-blur-2xl bg-black/[0.6] "
+          className="fixed inset-0 z-[100] backdrop-blur-2xl bg-black/[0.6]"
         >
-          {/* CLOSE BUTTON */}
           <button
             onClick={() => setOpen(false)}
             className="absolute top-6 right-6 text-xs uppercase opacity-60"
@@ -31,7 +35,6 @@ function MobileNavbar({ open, setOpen }: MobileNavbarProps) {
             Close
           </button>
 
-          {/* LINKS */}
           <div className="h-full flex flex-col justify-center px-8">
             <div className="space-y-6">
               {links.map((link, i) => (
@@ -39,7 +42,8 @@ function MobileNavbar({ open, setOpen }: MobileNavbarProps) {
                   key={link.name}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  //   whileTap={{ scale: 0.96 }}
+                  target={link.external ? "_blank" : undefined}
+                  rel={link.external ? "noopener noreferrer" : undefined}
                   initial={{ opacity: 0, y: 40 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 20 }}

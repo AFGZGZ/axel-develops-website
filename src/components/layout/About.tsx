@@ -65,7 +65,7 @@ function About() {
             >
               Throughout the past 5 years, I have worked creating 3D web
               solutions for the AEC sector, education projects, iterating quick
-              app ideas...
+              software ideas...
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 30 }}

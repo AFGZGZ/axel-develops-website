@@ -58,7 +58,7 @@ function Contact() {
           X
         </a>
         ,{" "}
-        <a
+        {/* <a
           href="https://bsky.app/profile/axeldevelops.bsky.social"
           target="_blank"
           rel="noopener noreferrer"
@@ -73,7 +73,7 @@ function Contact() {
           "
         >
           Bluesky
-        </a>{" "}
+        </a>{" "} */}
         or{" "}
         <a
           href="https://www.linkedin.com/in/axel-fernandez-b19651240"
