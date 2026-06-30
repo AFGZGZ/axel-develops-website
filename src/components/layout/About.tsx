@@ -47,8 +47,8 @@ function About() {
             >
               <h2>
                 I design and build web applications, mobile apps, and immersive
-                3D experiences with an artisanal approach. Based in Gyeonggi-do
-                / Seoul.
+                3D experiences with an artisanal approach. Based in Seongnam /
+                Seoul.
               </h2>
             </motion.p>
 

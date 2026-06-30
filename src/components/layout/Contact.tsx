@@ -14,10 +14,7 @@ function Contact() {
   }, []);
 
   return (
-    <section
-      id="contact"
-      className="mt-48 py-24 px-6 md:px-8 max-w-[800px] mx-auto"
-    >
+    <section id="contact" className="mt-48  px-6 md:px-8 max-w-[800px] mx-auto">
       <h2 className="text-4xl mb-10">Let’s work together</h2>
       <p className="mt-10 text-lg md:text-xl leading-relaxed max-w-[500px]">
         Book a free 20 minute consultation{" "}

@@ -5,6 +5,7 @@ import About from "./components/layout/About";
 import Services from "./components/layout/Services";
 import Projects from "./components/layout/Projects";
 import Contact from "./components/layout/Contact";
+import Info from "./components/layout/Info";
 
 export default function App() {
   return (
@@ -29,6 +30,7 @@ function Main() {
       <Services />
       <Projects />
       <Contact />
+      <Info />
       <p className="sr-only">
         Axel Develops is a creative developer based in Seoul, South Korea,
         specializing in modern web development, mobile app development, and
