@@ -10,6 +10,7 @@ import sqlite from "../../assets/sqlite.webp";
 import three from "../../assets/three.webp";
 import tokki from "../../assets/tokki.webp";
 import unreal from "../../assets/unreal.webp";
+import zero from "../../assets/zeroweb.webp";
 
 export const projects: Project[] = [
   {
@@ -18,41 +19,49 @@ export const projects: Project[] = [
     image: tokki,
     url: "https://www.tokkikorean.com",
     types: ["app"],
-    tech: ["React Native", "Android", "ML Kit"],
+    tech: ["React Native", "Java", "Android", "NLP", "ML Kit"],
   },
   {
-    title: "OKDict",
-    desc: "A desktop dictionary application for Windows, designed for fast Korean ↔ English lookup with ranking-based search.",
+    title: "Tokki Korean Dictionary",
+    desc: "A blazing fast offline Korean ↔ English/Spanish dictionary for Android",
     image: dict,
-    types: ["desktop"],
-    tech: ["React", "Electron", "Tailwind", "SQLite"],
-    url: "https://github.com/AFGZGZ/offline-korean-dictionary",
+    types: ["app"],
+    tech: ["React Native", "Expo", "Android"],
+    url: "https://play.google.com/store/apps/details?id=com.tokkidict",
   },
+  //   {
+  //   title: "OKDict",
+  //   desc: "A desktop dictionary application for Windows, designed for fast Korean ↔ English lookup with ranking-based search.",
+  //   image: dict,
+  //   types: ["desktop"],
+  //   tech: ["React", "Electron", "Tailwind", "SQLite"],
+  //   url: "https://github.com/AFGZGZ/offline-korean-dictionary",
+  // },
   {
     title: "SQLite Korean dictionaries",
-    desc: "JSON/XML-to-SQLite conversion tools and pre-packaged SQLite dictionaries based on KRDict data from the Korean Language Institute.",
+    desc: "JSON/XML to SQLite conversion tools and pre-packaged SQLite dictionaries based on the KRDict dictionary from the Korean Language Institute.",
     image: sqlite,
     types: ["other"],
-    tech: ["Python", "Node", "SQLite"],
+    tech: ["Python", "Javascript", "SQLite"],
     url: "https://github.com/AFGZGZ/SQLite-Korean-Dictionaries",
   },
   {
     title: "Facility management Web App with 360° photo viewer",
-    desc: "Led development of a facility management platform at atBIM. Project under NDA.",
+    desc: "I led the development of a facility management platform at atBIM for a US based client. Project under NDA.",
     image: three,
     types: ["web"],
-    tech: ["React", "Three.js", "Express", "MongoDB"],
+    tech: ["React", "Three.js", "Express", "MongoDB", "Azure"],
     details:
-      "In addition to full-stack development, I built a lightweight embeddable 360° photo viewer with interactive hotspots using Three.js, plus a Mapbox integration for visual ZIP code selection.",
+      "I introduce several custom implementations like a lightweight embeddable 360° photo viewer with interactive hotspots using Three.js and a Mapbox integration with a special geojson layer for visual ZIP code selection in all US states.",
   },
   {
     title: "Autodesk Revit plugin for a robotics layout solution",
-    desc: "As part of atBIM I contributed with the development of a data extraction Revit plugin for a Fortune 500 company. Unfortunately the project is under NDA",
+    desc: "As part of atBIM I contributed with the development of a data extraction Revit plugin for a Fortune 500 company. Project under NDA.",
     image: revit,
     types: ["other"],
-    tech: ["C#", "Autodesk Revit"],
+    tech: ["C#", "Autodesk Revit", "CAD"],
     details:
-      "Focused on extracting and categorizing data from Revit models for downstream robot instruction generation.",
+      "I Focused on the extraction and categorization of data from Revit models for downstream layout generation.",
   },
   {
     title:
@@ -62,32 +71,40 @@ export const projects: Project[] = [
     types: ["web"],
     tech: ["Autodesk Platform Services", "React", "Express"],
     details:
-      "Integrated Autodesk's 3D viewer and data APIs to let clients visualize, inspect, and filter retail installations across locations.",
+      "I Integrated Autodesk's 3D viewer and data APIs to let clients visualize, inspect, and filter retail installations across multiple locations.",
   },
   {
-    title: "VR/AR catalog for commercial spaces furniture",
-    desc: "My first project at atBIM was to co-develop a configurable VR/AR catalog and asset pipeline for commercial furniture visualization. Project under NDA.",
+    title: "VR catalog for commercial spaces furniture",
+    desc: "My first project at atBIM was to co-develop a configurable VR catalog and asset pipeline for commercial furniture visualization. Project under NDA.",
     image: unreal,
     types: ["ar/vr"],
-    tech: ["Unreal Engine", "Blueprints", "Autodesk tools"],
+    tech: ["Unreal Engine", "VR", "Autodesk tools"],
     details:
-      "Built a pipeline to transform Autodesk models into interactive Unreal-based AR/VR experiences with a  custom 3ds Max scripts to normalize axis differences between Autodesk and Unreal workflows.",
-  },
-  {
-    title: "Jam Games",
-    desc: "A collection of game jam projects built in 1–7 days, mostly browser-based experiments and prototypes.",
-    image: games,
-    types: ["games"],
-    tech: ["React"],
-    url: "https://itch.io/profile/afg",
+      "I focused on introducing an 'on execution' data injection system and refined the pipeline with a custom 3ds Max scripts to normalize 3D asset integration between Autodesk and Unreal workflows.",
   },
   {
     title: "YouTube™ Subtitle to text downloader Chrome extension",
     desc: "A lightweight and simple to use, open-source Chrome extension for downloading txt files with all the subtitles (line by line) from a YouTube™ video.",
     image: ext,
     types: ["other"],
-    tech: ["Chrome extension", "Browser Javascript Injection"],
+    tech: ["Chrome extension", "Javascript", "Browser Javascript Injection"],
     url: "https://chromewebstore.google.com/detail/youtube-subtitle-to-text/neefmbgjalidohpipkjabeeploobfoon?pli=1",
+  },
+  {
+    title: "The 000 website initiative",
+    desc: "An open-source project to help small businesses and organizations have a true 0 cost website. The pilot has started with the 'Seoul Indies' community.",
+    image: zero,
+    types: ["web"],
+    tech: ["Astro", "Cloudflare Pages", "Cloudflare workers", "Decap CMS"],
+    url: "https://github.com/AFGZGZ/new-seoul-indies-project",
+  },
+  {
+    title: "Jam Games",
+    desc: "A collection of game jam projects built in 1–7 days, mostly browser-based experiments and prototypes.",
+    image: games,
+    types: ["games"],
+    tech: ["React", "Game Design"],
+    url: "https://itch.io/profile/afg",
   },
   {
     title: "Lenguaki",
@@ -102,7 +119,7 @@ export const projects: Project[] = [
     title: "Cool School Club",
     desc: "COMING SOON!",
     image: csc,
-    types: ["web"],
-    tech: ["Hono", "Cloudflare Workers", "React"],
+    types: ["web", "AR"],
+    tech: ["AR", "React", "Firebase", "Firestore"],
   },
 ];
