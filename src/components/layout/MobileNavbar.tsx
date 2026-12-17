@@ -1,21 +1,18 @@
 import { motion, AnimatePresence } from "framer-motion";
+import { Link } from "react-router-dom";
 
 type MobileNavbarProps = {
   open: boolean;
   setOpen: React.Dispatch<React.SetStateAction<boolean>>;
+  onSectionClick: (section: string) => void;
 };
 
-function MobileNavbar({ open, setOpen }: MobileNavbarProps) {
+function MobileNavbar({ open, setOpen, onSectionClick }: MobileNavbarProps) {
   const links = [
-    { name: "About", href: "#about" },
-    { name: "Services", href: "#services" },
-    { name: "Projects", href: "#projects" },
-    { name: "Contact", href: "#contact" },
-    {
-      name: "Blog",
-      href: "https://blog.axeldevelops.com/",
-      external: true,
-    },
+    { name: "About", section: "about" },
+    { name: "Services", section: "services" },
+    { name: "Projects", section: "projects" },
+    { name: "Contact", section: "contact" },
   ];
 
   return (
@@ -38,12 +35,9 @@ function MobileNavbar({ open, setOpen }: MobileNavbarProps) {
           <div className="h-full flex flex-col justify-center px-8">
             <div className="space-y-6">
               {links.map((link, i) => (
-                <motion.a
+                <motion.button
                   key={link.name}
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  target={link.external ? "_blank" : undefined}
-                  rel={link.external ? "noopener noreferrer" : undefined}
+                  onClick={() => onSectionClick(link.section)}
                   initial={{ opacity: 0, y: 40 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 20 }}
@@ -54,6 +48,7 @@ function MobileNavbar({ open, setOpen }: MobileNavbarProps) {
                   }}
                   className="
                     block
+                    text-left
                     text-[clamp(2.5rem,10vw,5rem)]
                     leading-[1]
                     tracking-tight
@@ -61,8 +56,33 @@ function MobileNavbar({ open, setOpen }: MobileNavbarProps) {
                   "
                 >
                   {link.name}
-                </motion.a>
+                </motion.button>
               ))}
+
+              {/* BLOG */}
+              <motion.a
+                href="https://blog.axeldevelops.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setOpen(false)}
+                initial={{ opacity: 0, y: 40 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: 20 }}
+                transition={{
+                  duration: 0.6,
+                  delay: (links.length + 1) * 0.08,
+                  ease: [0.76, 0, 0.24, 1],
+                }}
+                className="
+                  block
+                  text-[clamp(2.5rem,10vw,5rem)]
+                  leading-[1]
+                  tracking-tight
+                  font-medium
+                "
+              >
+                Blog
+              </motion.a>
             </div>
           </div>
         </motion.div>
