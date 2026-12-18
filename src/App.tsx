@@ -2,6 +2,7 @@ import { HashRouter, Routes, Route } from "react-router-dom";
 import Background from "./components/background/Background";
 import Home from "./pages/Home";
 import OutOfTabsPrivacy from "./pages/oot/Privacy";
+import YsttPrivacy from "./pages/ystt/Privacy";
 
 export default function App() {
   return (
@@ -10,6 +11,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/oot/privacy" element={<OutOfTabsPrivacy />} />
+          <Route path="/ystt/privacy" element={<YsttPrivacy />} />
         </Routes>
       </HashRouter>
       <Background />
